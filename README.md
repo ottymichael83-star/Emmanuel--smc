@@ -1,2 +1,2 @@
-# Emmanuel--smc
+# Emmanuel--s
 Smc trading backend
